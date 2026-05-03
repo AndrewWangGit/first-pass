@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp
+  xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:type="TaskPaneApp">
+  <Id>fe10b937-7217-40bb-9854-3787c2bf2cd1</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>First Pass</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+  <DisplayName DefaultValue="Hello World Add-in"/>
+  <Description DefaultValue="A Hello World PowerPoint add-in"/>
+  <IconUrl DefaultValue="https://andrewwanggit.github.io/first-pass/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://andrewwanggit.github.io/first-pass/assets/icon-80.png"/>
+  <SupportUrl DefaultValue="https://github.com/AndrewWangGit/first-pass"/>
+  <AppDomains>
+    <AppDomain>https://andrewwanggit.github.io</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Presentation"/>
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://andrewwanggit.github.io/first-pass/taskpane.html"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+</OfficeApp>
